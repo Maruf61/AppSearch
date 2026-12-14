@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">App Search</string>
+    <string name="search_hint">Search apps</string>
+    <string name="settings_title">Settings</string>
+    <string name="back">Back</string>
+    <plurals name="launch_count">
+        <item quantity="one">%1$d×</item>
+        <item quantity="other">%1$d×</item>
+    </plurals>
+    <plurals name="launch_count_spoken">
+        <item quantity="one">Opened %1$d time</item>
+        <item quantity="other">Opened %1$d times</item>
+    </plurals>
+    <string name="pinned">Pinned</string>
+    <string name="pin_symbol" translatable="false">★</string>
+    <string name="work_profile">Work profile</string>
+    <string name="tile_label">App Search</string>
+    <string name="widget_label">App Search bar</string>
+    <string name="notification_channel">Launcher shortcut</string>
+    <string name="notification_text">Tap to search your apps</string>
+
+    <string name="status_loading">Loading apps…</string>
+    <string name="status_no_apps">No apps found.</string>
+    <string name="status_no_results">No results.</string>
+    <string name="status_hint">Type to search %1$d apps.</string>
+
+    <string name="toast_cannot_open">Could not open this app.</string>
+    <string name="toast_hidden">Hidden from search. Undo in Settings › Hidden apps.</string>
+    <string name="toast_preparing_apk">Preparing APK…</string>
+    <string name="toast_apk_failed">Could not read the APK.</string>
+    <string name="toast_recents_cleared">Recent launches cleared.</string>
+    <string name="toast_counters_reset">Launch counters reset.</string>
+    <string name="toast_no_hidden">No hidden apps.</string>
+    <string name="toast_notification_denied">Notification permission was denied.</string>
+    <string name="toast_export_ok">Backup saved.</string>
+    <string name="toast_export_failed">Could not save the backup.</string>
+    <string name="toast_import_ok">Backup restored.</string>
+    <string name="toast_import_failed">This file is not a valid App Search backup.</string>
+    <string name="toast_position_reading">Reading the home-screen layout…</string>
+    <string name="toast_position_ok">Found %1$d home-screen icons. No root was needed.</string>
+    <string name="toast_position_ok_root">Found %1$d home-screen icons, read with root.</string>
+
+    <string name="position_unknown">Not found on the home screen.</string>
+
+    <string name="action_locate">Show on home screen</string>
+    <string name="more_actions">More actions</string>
+    <string name="action_pin">Pin to top</string>
+    <string name="action_unpin">Unpin</string>
+    <string name="action_aliases">Aliases…</string>
+    <string name="action_hide">Hide from search</string>
+    <string name="action_app_info">App info</string>
+    <string name="action_store">Open in Play Store</string>
+    <string name="action_share_apk">Share APK</string>
+    <string name="action_uninstall">Uninstall</string>
+    <plurals name="action_reset_count">
+        <item quantity="one">Reset launch count (%1$d launch)</item>
+        <item quantity="other">Reset launch count (%1$d launches)</item>
+    </plurals>
+
+    <string name="alias_title">Aliases for %1$s</string>
+    <string name="alias_message">Extra words that find this app. Separate them with commas.</string>
+    <string name="alias_hint">bank, money</string>
+    <string name="confirm_cannot_undo">This cannot be undone.</string>
+
+    <string name="section_search">Search</string>
+    <string name="section_behaviour">Behaviour</string>
+    <string name="section_appearance">Appearance</string>
+    <string name="section_position">Position text</string>
+    <string name="section_access">Quick access</string>
+    <string name="section_data">Data</string>
+    <string name="section_about">About</string>
+
+    <string name="pref_rank_usage">Rank by usage</string>
+    <string name="pref_rank_usage_summary">Among equally good matches, apps you open most come first</string>
+    <string name="pref_match_package">Match package names</string>
+    <string name="pref_match_package_summary">Also find apps by their package name, such as com.whatsapp</string>
+    <string name="pref_fuzzy">Tolerate typos</string>
+    <string name="pref_fuzzy_summary">Find apps despite a wrong or missing letter</string>
+    <string name="pref_show_all">Show all apps when empty</string>
+    <string name="pref_show_all_summary">List every app below pinned and recent ones before you type</string>
+
+    <string name="pref_quick_exit">Quick exit</string>
+    <string name="pref_quick_exit_summary">Back closes the search at once, not only the keyboard</string>
+    <string name="pref_long_press">Long-press a result</string>
+    <string name="long_press_locate">Show the app on the home screen</string>
+    <string name="long_press_menu">Open the menu</string>
+    <string name="pref_keep_history">Keep recent launches</string>
+    <string name="pref_keep_history_summary">Remember what you open, for the recents list and usage ranking</string>
+    <string name="pref_keep_query">Keep search text briefly</string>
+    <string name="pref_keep_query_summary">Coming back within 10 seconds restores your last search</string>
+    <string name="pref_show_in_recents">Show in recent apps</string>
+    <string name="pref_disable_animations">Disable animations</string>
+
+    <string name="pref_theme">Theme</string>
+    <string name="theme_system">Follow system</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_black">Black (AMOLED)</string>
+    <string name="pref_layout">Layout</string>
+    <string name="layout_list">List</string>
+    <string name="layout_grid">Grid</string>
+    <string name="pref_grid_columns">Grid columns</string>
+    <string name="pref_icon_size">Icon size</string>
+    <string name="pref_text_size">Text size</string>
+    <string name="size_small">Small</string>
+    <string name="size_medium">Medium</string>
+    <string name="size_large">Large</string>
+    <string name="pref_icon_pack">Icon pack</string>
+    <string name="icon_pack_system">System icons</string>
+
+    <string name="pref_show_position">Show position under each result</string>
+    <string name="pref_show_position_summary">Page, row and column or folder, as text. Tried without root first; root is only used if you agree.</string>
+    <string name="root_title">Root is needed for this</string>
+    <string name="root_message">App Search tried to read the home-screen layout as a normal app, and the launcher refused: it reserves that data for system apps.\n\nWith root, App Search can read it by running one read-only command each time it opens:\n\ncontent query content://com.miui.home.launcher.settings/favorites\n\nIt only reads which page, row, column or folder each icon is in. Nothing is changed, and nothing leaves your phone.\n\nBefore you continue, allow root for App Search in your root manager (KernelSU, Magisk or APatch).\n\nLong-press “Show on home screen” does not need root.</string>
+    <string name="root_continue">Continue</string>
+    <string name="root_denied_title">Turned on, waiting for root</string>
+    <string name="root_denied_message">The setting is on, but App Search has not been given root yet, so no positions can be shown.\n\nOpen your root manager (KernelSU: Superuser tab), find App Search and allow it. Positions then appear the next time you open the search. You do not need to change this setting again.</string>
+    <string name="root_failed_title">Position text is off</string>
+    <string name="pref_lock">Protect hidden apps</string>
+    <string name="lock_off">Off</string>
+    <string name="lock_off_summary">Off. Anyone using the phone can open the hidden list.</string>
+    <string name="lock_device">Fingerprint or screen lock</string>
+    <string name="lock_password">Password</string>
+    <string name="lock_prompt_title">Hidden apps</string>
+    <string name="lock_prompt_subtitle">Confirm it is you</string>
+    <string name="lock_password_hint">Password</string>
+    <string name="lock_wrong_password">Wrong password</string>
+    <string name="lock_set_password">Set a password</string>
+    <string name="lock_set_password_message">It cannot be recovered. If you forget it, clear the app\'s data to start again.</string>
+    <string name="lock_new_password">New password</string>
+    <string name="lock_repeat_password">Repeat password</string>
+    <string name="lock_too_short">Use at least 4 characters</string>
+    <string name="lock_mismatch">The passwords do not match</string>
+    <string name="lock_device_unavailable">Set up a screen lock on this phone first (needs Android 11 or newer).</string>
+    <string name="pref_conceal">Conceal this part</string>
+    <string name="pref_conceal_summary">Remove every trace of hidden apps from Settings and menus</string>
+    <string name="conceal_message">Hidden apps, its protection and this switch will disappear from Settings, and “Hide from search” will disappear from the app menu.\n\nTo bring them back: tap “App Search” under About 7 times. They disappear again when you leave Settings.\n\nNothing on screen will remind you of this.</string>
+    <string name="conceal_confirm">Conceal</string>
+    <string name="lock_device_removed">This phone no longer has a screen lock, so protection of hidden apps was switched off.</string>
+    <string name="hidden_show_all">Unhide all</string>
+    <string name="hidden_explanation">Ticked apps do not appear in search results.</string>
+    <string name="hidden_filter_hint">Filter apps</string>
+
+    <string name="pref_notification">Notification shortcut</string>
+    <string name="pref_notification_summary">Keep a silent notification that opens the search</string>
+    <string name="pref_add_tile">Add Quick Settings tile</string>
+    <string name="pref_add_tile_summary">Open the search from the Quick Settings panel</string>
+    <string name="pref_add_widget">Add home-screen widget</string>
+    <string name="pref_add_widget_summary">A search bar on your home screen</string>
+
+    <string name="pref_hidden_apps">Hidden apps</string>
+    <plurals name="hidden_count">
+        <item quantity="one">%1$d app hidden from search</item>
+        <item quantity="other">%1$d apps hidden from search</item>
+    </plurals>
+    <string name="pref_clear_recents">Clear recent launches</string>
+    <string name="pref_reset_counters">Reset all launch counters</string>
+    <string name="pref_reset_counters_summary">Forget how often each app was opened</string>
+    <string name="pref_export">Export backup</string>
+    <string name="pref_export_summary">Settings, pins, aliases, hidden apps and counters</string>
+    <string name="pref_import">Import backup</string>
+    <string name="pref_import_summary">Replaces the current settings and data</string>
+
+    <string name="about_summary">Version %1$s · %2$d apps found</string>
+</resources>
